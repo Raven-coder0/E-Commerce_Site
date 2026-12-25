@@ -1,9 +1,12 @@
+"use client";
+
 import { cn } from '@/lib/utils';
 import Image from 'next/image';
 import { getFeaturedProducts, getNewProducts, getOnSaleProducts } from '@/lib/data';
 import { useToastStore } from '@/store';
+import { ProductGrid } from '@/components/product/ProductGrid';
 
-export const HomePage = () => {
+export default function HomePage() {
   const { addToast } = useToastStore();
   const featured = getFeaturedProducts(8);
   const newArrivals = getNewProducts(6);

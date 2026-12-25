@@ -1,8 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap');
 
 @layer base {
   :root {
@@ -89,24 +89,28 @@
 }
 
 @layer components {
-  .shadow-border {
-    @apply shadow-border;
+  .font-button {
+    @apply text-sm font-semibold tracking-wide;
   }
 
-  .shadow-border-light {
-    @apply shadow-border-light;
+  .box-border {
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08);
   }
 
-  .shadow-card {
-    @apply shadow-card;
+  .box-border-light {
+    box-shadow: 0 0 0 1px rgb(235, 235, 235);
   }
 
-  .shadow-card-hover {
-    @apply shadow-card-hover;
+  .box-card {
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08), 0 2px 2px rgba(0, 0, 0, 0.04), 0 8px 8px -8px rgba(0, 0, 0, 0.04), 0 0 0 1px #fafafa;
   }
 
-  .shadow-stripe-elevated {
-    @apply shadow-stripe-elevated;
+  .box-card-hover {
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12), 0 4px 4px rgba(0, 0, 0, 0.06), 0 16px 16px -8px rgba(0, 0, 0, 0.06), 0 0 0 1px #fafafa;
+  }
+
+  .box-stripe-elevated {
+    box-shadow: rgba(50,50,93,0.25) 0px 30px 45px -30px, rgba(0,0,0,0.1) 0px 18px 36px -18px;
   }
 
   .btn-primary {
@@ -118,7 +122,7 @@
 
   .btn-secondary {
     @apply inline-flex items-center justify-center gap-2 px-6 py-3 bg-neutral-0 text-neutral-900 font-button rounded-standard
-           shadow-border hover:bg-neutral-50 active:scale-[0.98] transition-all duration-fast
+           shadow-border-light hover:bg-neutral-50 active:scale-[0.98] transition-all duration-fast
            focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-purple focus-visible:ring-offset-2
            disabled:opacity-50 disabled:cursor-not-allowed;
   }
@@ -149,8 +153,8 @@
   }
 
   .card {
-    @apply bg-neutral-0 rounded-comfortable shadow-card transition-all duration-normal
-           hover:shadow-card-hover;
+    @apply bg-neutral-0 rounded-comfortable box-card transition-all duration-normal
+           hover:box-card-hover;
   }
 
   .card-interactive {
@@ -206,7 +210,9 @@
   }
 
   .text-body {
-    @apply text-body text-neutral-600;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #333333;
   }
 
   .text-body-lg {
@@ -218,7 +224,10 @@
   }
 
   .text-caption {
-    @apply text-caption text-neutral-400;
+    font-size: 0.75rem;
+    line-height: 1.33;
+    font-weight: 400;
+    color: #666666;
   }
 }
 
@@ -247,5 +256,58 @@
       transition-duration: 0.01ms !important;
       scroll-behavior: auto !important;
     }
+  }
+}
+
+/* Custom utility classes from the design system */
+@layer base {
+  .font-body-sm {
+    font-size: 1rem;
+    line-height: 1.5;
+    font-weight: 400;
+  }
+
+  .text-body {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #333333;
+  }
+
+  .text-body-lg {
+    font-size: 1.25rem;
+    line-height: 1.8;
+    font-weight: 400;
+  }
+
+  .text-body-sm {
+    font-size: 0.875rem;
+    line-height: 1.5;
+    font-weight: 400;
+  }
+
+  .text-caption {
+    font-size: 0.75rem;
+    line-height: 1.33;
+    font-weight: 400;
+  }
+
+  .rounded-standard {
+    border-radius: 6px;
+  }
+
+  .rounded-comfortable {
+    border-radius: 8px;
+  }
+
+  .pill {
+    border-radius: 9999px;
+  }
+
+  .font-semibold {
+    font-weight: 600;
+  }
+
+  .font-medium {
+    font-weight: 500;
   }
 }

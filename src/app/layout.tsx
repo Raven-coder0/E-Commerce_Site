@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import './globals.css';
-import { CommerceProvider } from './src/app/provider';
+import { CommerceProvider } from './provider';
 
 export const metadata: Metadata = {
   title: 'eCommerce Store',

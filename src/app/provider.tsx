@@ -1,10 +1,11 @@
+"use client"
 import type { ReactNode } from 'react';
-import { useCartStore } from './src/store';
-import { useWishlistStore } from './src/store';
-import { useAuthStore } from './src/store';
-import { useFilterStore } from './src/store';
-import { useToastStore } from './src/store';
-import { useUIStore } from './src/store';
+import { useCartStore } from '../store';
+import { useWishlistStore } from '../store';
+import { useAuthStore } from '../store';
+import { useFilterStore } from '../store';
+import { useToastStore } from '../store';
+import { useUIStore } from '../store';
 
 export function CommerceProvider({ children }: { children: ReactNode }) {
   // Initialize stores

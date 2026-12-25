@@ -1,6 +1,8 @@
+"use client";
+
 import { cn } from '@/lib/utils';
-import { useCartStore, useAuthStore, useUIStore } from '@/store';
-import { useRouter, useTransition } from 'next/navigation';
+import { useAuthStore, useUIStore } from '@/store';
+import { useRouter } from 'next/navigation';
 import { formatPrice } from '@/lib/utils';
 
 export const CheckoutPage = () => {

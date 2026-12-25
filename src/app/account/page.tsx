@@ -1,3 +1,5 @@
+"use client";
+
 import { cn } from '@/lib/utils';
 import { useAuthStore, useUIStore } from '@/store';
 import { useRouter } from 'next/navigation';

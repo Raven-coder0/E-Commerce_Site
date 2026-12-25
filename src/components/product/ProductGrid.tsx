@@ -2,6 +2,7 @@ import { cn } from '@/lib/utils';
 import Image from 'next/image';
 import { getProductBySlug, searchProducts, filterProducts } from '@/lib/data';
 import { useFilterStore } from '@/store';
+import { ProductCard } from '@/components/product/ProductCard';
 
 export interface ProductGridProps {
   products: Product[];

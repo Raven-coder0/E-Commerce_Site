@@ -1,6 +1,7 @@
 import { cn } from '@/lib/utils';
 import Image from 'next/image';
 import { useToastStore } from '@/store';
+import { getRatingStars, calculateDiscount } from '@/lib/utils';
 
 export interface ProductCardProps {
   product: Product;
